@@ -1,4 +1,4 @@
-![Mainul Islam, Software Engineer and Digital Marketing Expert. One line runs from ad click to landing page, order, stock and invoice.](header.png)
+![Mainul Islam, Software Engineer and Digital Marketing Expert. Shown beside the TrackShield tracking dashboard.](mainul-islam.jpg)
 
 **I build the software a business runs on, and the marketing that brings customers to it.**
 

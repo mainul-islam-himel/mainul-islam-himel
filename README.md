@@ -1,4 +1,4 @@
-![Mainul Islam, full-stack developer and co-founder of Busicus, Bangladesh](banner.jpg)
+![Mainul Islam, full-stack developer and co-founder of Busicus, Bangladesh](profile-banner.jpg)
 
 I'm a full-stack developer and co-founder of Busicus, where we build websites, POS software and Android apps for businesses. I work with TypeScript, Java and Python, and publish what I can here for free.
 
@@ -22,14 +22,12 @@ I'm a full-stack developer and co-founder of Busicus, where we build websites, P
 
 [Install it](https://github.com/mainul-islam-himel/social-post-kit#install-claude-code) · [Ready prompts](https://github.com/mainul-islam-himel/social-post-kit/blob/main/PROMPTS.md) · [Report a problem or ask for a template](https://github.com/mainul-islam-himel/social-post-kit/issues/new)
 
-## Experience
+## Experience and education
 
-| Where | What | When |
-|---|---|---|
-| **Busicus** | Co-founder. Web development, POS software, Android apps and SEO | 2022 to now |
-| **ERP.COM.BD** | Software engineer | 2020 to 2022 |
-| **IBCS-Primax Software Bangladesh** | Intern | 2018 |
-| **Feni Computer Institute** | Studied computer science and technology | 2014 to 2018 |
+- **Busicus**, co-founder, 2022 to now. Web development, POS software, Android apps and SEO.
+- **ERP.COM.BD**, software engineer, 2020 to 2022
+- **IBCS-Primax Software Bangladesh**, intern, 2018
+- **Feni Computer Institute**, computer science and technology, 2014 to 2018
 
 ## বাংলায়
 
